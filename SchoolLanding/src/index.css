@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+  /* Accounts for the sticky navbar */
+}
+
+body {
+  font-family: 'Fraunces', serif;
+  background-color: #fdfdfd;
+  color: #333;
+}
+
+body, p, h1, h2, h3, h4, h5, h6, li, a, span, div {
+  line-height: 1.25 !important;
+  word-spacing: -2px !important;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
